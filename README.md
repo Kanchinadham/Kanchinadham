@@ -52,6 +52,7 @@ I believe in writing clean, maintainable code, solving problems systematically a
 | --- | --- | --- |
 | [**Live System Monitor**](https://github.com/Kanchinadham/live-system-monitor) | Real-time Linux telemetry dashboard with live CPU load, memory and disk metrics streamed via Server-Sent Events. | Python · Linux · Docker · Kubernetes · AWS |
 | [**Incident Tracker API**](https://github.com/Kanchinadham/incident-tracker-api) | Java REST API for creating, tracking and resolving operational incidents with severity and status validation. | Java · REST · Docker · Kubernetes · AWS |
+| [**AI DevOps Agent**](https://github.com/Kanchinadham/ai-devops-agent) | Live health diagnostics, adaptive latency anomaly detection and read-only troubleshooting recommendations. | Python · Docker · GitHub Actions |
 
 ### Live Demos
 
@@ -59,6 +60,7 @@ I believe in writing clean, maintainable code, solving problems systematically a
 | --- | --- | --- |
 | Live System Monitor | [Open dashboard](https://live-system-monitor-23bg.onrender.com) | [Health](https://live-system-monitor-23bg.onrender.com/health) |
 | Incident Tracker API | [View incident API](https://incident-tracker-api-ehh1.onrender.com/incidents) | [Health](https://incident-tracker-api-ehh1.onrender.com/health) |
+| AI DevOps Agent | [Open agent dashboard](https://ai-devops-agent-zzl3.onrender.com) | [Health](https://ai-devops-agent-zzl3.onrender.com/health) |
 
 Hosted on Render free Docker web services in Singapore. First requests after inactivity may take a minute or more. The public incident API uses shared, temporary in-memory data; use sample data only, never confidential information. The monitor displays Linux metrics visible to its hosting environment.
 
@@ -68,8 +70,9 @@ Hosted on Render free Docker web services in Singapore. First requests after ina
 | --- | --- | --- |
 | Live System Monitor | [Docker, Kubernetes & AWS](https://github.com/Kanchinadham/live-system-monitor/blob/main/DEPLOYMENT.md) | [![CI](https://github.com/Kanchinadham/live-system-monitor/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/live-system-monitor/actions/workflows/ci-cd.yml) |
 | Incident Tracker API | [Docker, Kubernetes & AWS](https://github.com/Kanchinadham/incident-tracker-api/blob/main/DEPLOYMENT.md) | [![CI](https://github.com/Kanchinadham/incident-tracker-api/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/incident-tracker-api/actions/workflows/ci-cd.yml) |
+| AI DevOps Agent | [Docker & Render](https://github.com/Kanchinadham/ai-devops-agent#deployment) | [![CI](https://github.com/Kanchinadham/ai-devops-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/ai-devops-agent/actions/workflows/ci.yml) |
 
-Both are working portfolio prototypes with automated container builds and smoke tests. Both live demos run on Render, with automatic redeployment after CI checks pass. Kubernetes manifests and AWS ECS Fargate deployment templates are included but have not been deployed to those platforms.
+These are working portfolio prototypes with automated container builds and smoke tests. Live demos run on Render, with automatic redeployment after CI checks pass. Kubernetes manifests and AWS ECS Fargate deployment templates are included for the monitor and incident API but have not been deployed to those platforms. The DevOps agent uses adaptive statistical detection and rule-based diagnostics, not an LLM. Scans are on demand and read-only.
 
 ## GitHub Activity
 
