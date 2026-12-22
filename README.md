@@ -52,7 +52,7 @@ I believe in writing clean, maintainable code, solving problems systematically a
 | --- | --- | --- |
 | [**Live System Monitor**](https://github.com/Kanchinadham/live-system-monitor) | Real-time Linux telemetry dashboard with live CPU load, memory and disk metrics streamed via Server-Sent Events. | Python · Linux · Docker · Kubernetes · AWS |
 | [**Incident Tracker API**](https://github.com/Kanchinadham/incident-tracker-api) | Java REST API for creating, tracking and resolving operational incidents with severity and status validation. | Java · REST · Docker · Kubernetes · AWS |
-| [**AI DevOps Agent**](https://github.com/Kanchinadham/ai-devops-agent) | Live health diagnostics, adaptive latency anomaly detection and read-only troubleshooting recommendations. | Python · Docker · GitHub Actions |
+| [**AI DevOps Agent**](https://github.com/Kanchinadham/ai-devops-agent) | Live health diagnostics, configurable scheduled monitoring, automated runbooks and optional OpenAI incident analysis. | Python · OpenAI API · Docker · GitHub Actions |
 
 ### Live Demos
 
@@ -72,7 +72,7 @@ Hosted on Render free Docker web services in Singapore. First requests after ina
 | Incident Tracker API | [Docker, Kubernetes & AWS](https://github.com/Kanchinadham/incident-tracker-api/blob/main/DEPLOYMENT.md) | [![CI](https://github.com/Kanchinadham/incident-tracker-api/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/incident-tracker-api/actions/workflows/ci-cd.yml) |
 | AI DevOps Agent | [Docker & Render](https://github.com/Kanchinadham/ai-devops-agent#deployment) | [![CI](https://github.com/Kanchinadham/ai-devops-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/ai-devops-agent/actions/workflows/ci.yml) |
 
-These are working portfolio prototypes with automated container builds and smoke tests. Live demos run on Render, with automatic redeployment after CI checks pass. Kubernetes manifests and AWS ECS Fargate deployment templates are included for the monitor and incident API but have not been deployed to those platforms. The DevOps agent uses adaptive statistical detection and rule-based diagnostics, not an LLM. Scans are on demand and read-only.
+These are working portfolio prototypes with automated container builds and smoke tests. Live demos run on Render, with automatic redeployment after CI checks pass. Kubernetes manifests and AWS ECS Fargate deployment templates are included for the monitor and incident API but have not been deployed to those platforms. The DevOps agent supports adaptive statistical detection, automated read-only troubleshooting and optional OpenAI-generated analysis. Scheduled monitoring requires an always-on host and enabled interval; generative analysis requires a configured API key. The live dashboard displays the active configuration.
 
 ## GitHub Activity
 
