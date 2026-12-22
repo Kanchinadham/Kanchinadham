@@ -46,6 +46,22 @@ I believe in writing clean, maintainable code, solving problems systematically a
 - Containerization and orchestration with Docker and Kubernetes
 - Version control, automation and continuous learning
 
+## Featured Software Engineering Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**Live System Monitor**](https://github.com/Kanchinadham/live-system-monitor) | Real-time Linux telemetry dashboard with live CPU load, memory and disk metrics streamed via Server-Sent Events. | Python · Linux · Docker · Kubernetes · AWS |
+| [**Incident Tracker API**](https://github.com/Kanchinadham/incident-tracker-api) | Java REST API for creating, tracking and resolving operational incidents with severity and status validation. | Java · REST · Docker · Kubernetes · AWS |
+
+### Build, test & deployment
+
+| Project | Deployment guide | CI/CD |
+| --- | --- | --- |
+| Live System Monitor | [Docker, Kubernetes & AWS](https://github.com/Kanchinadham/live-system-monitor/blob/main/DEPLOYMENT.md) | [![CI](https://github.com/Kanchinadham/live-system-monitor/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/live-system-monitor/actions/workflows/ci-cd.yml) |
+| Incident Tracker API | [Docker, Kubernetes & AWS](https://github.com/Kanchinadham/incident-tracker-api/blob/main/DEPLOYMENT.md) | [![CI](https://github.com/Kanchinadham/incident-tracker-api/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Kanchinadham/incident-tracker-api/actions/workflows/ci-cd.yml) |
+
+Both are working portfolio prototypes with automated container builds and smoke tests. Kubernetes manifests and AWS ECS Fargate deployment templates are included; live cloud deployment has not been performed.
+
 ## GitHub Activity
 
 Explore my [GitHub profile](https://github.com/Kanchinadham) for repositories and contribution activity.
